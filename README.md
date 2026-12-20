@@ -107,8 +107,8 @@ In my own words:
 - 🖨️ **Printables:** [printables.com/@PB420_2457781](https://www.printables.com/@PB420_2457781)
 - 🧱 **MakerWorld:** [makerworld.com/en/@user_311484535](https://makerworld.com/en/@user_311484535)
 - 📺 **PhatBLOKE** on Twitch, YouTube and Kick (from January 2027)
-
-*Everything I make for the community is free, forever. Unless you want to donate a Ko-fi ☕*
+- ☕ **Ko-Fi** https://ko-fi.com/phatbloke
+*Everything I make for the community is free, forever. Unless you want to donate a Ko-fi *
 
 ---
 
