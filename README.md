@@ -58,6 +58,14 @@ Currently in active development, working towards its first release candidate. Th
 
 *Build it once. Use it everywhere.*
 
+![DepotOS Command Centre](assets/depotos-command-centre.webp)
+
+![DepotOS cockpit and ship systems](assets/depotos-cockpit.webp)
+
+![DepotOS telemetry dashboard](assets/depotos-telemetry.webp)
+
+![DepotOS AI Layout Studio](assets/depotos-ai-layout-studio.webp)
+
 ### 📋 ![Smaller builds](assets/smaller-builds-heading.svg)
 - **[checklist-app](https://github.com/PhatBLOKE/checklist-app):** a zero-dependency checklist web app. Paste in a messy list and it turns into tickable items, with tabs, priorities, due dates, drag-and-drop and confetti at 100%. Pure HTML, CSS and JavaScript, works offline.
 
