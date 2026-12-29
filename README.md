@@ -1,4 +1,4 @@
-# EZ now, PhatBLOKE here 👋
+# ![EZ now, PhatBLOKE here](assets/phatbloke-intro-heading.svg) 👋
 
 **Karl** · UK · streams as **PhatBLOKE**
 
@@ -8,7 +8,7 @@ I'm a hands-on bloke learning to build things in code. Before code it was copper
 
 ---
 
-## 🔧 Who I am
+## 🔧 ![Who I am](assets/who-i-am-heading.svg)
 
 I've spent my whole working life fixing things with my hands.
 
@@ -21,9 +21,9 @@ I've got ADHD, and I'm open about it. I'm usually up between 4 and 6am with a do
 
 ---
 
-## 🛠️ What I'm building
+## 🛠️ ![What I'm building](assets/what-im-building-heading.svg)
 
-### 🏭 Bloke's Depot: [blokesdepot.co.uk](https://www.blokesdepot.co.uk)
+### 🏭 [![Bloke's Depot: blokesdepot.co.uk](assets/blokes-depot-heading.svg)](https://www.blokesdepot.co.uk/)
 My umbrella brand for everything I design to print. The site went live in November 2026, in a rain-slicked cyberpunk industrial style. Each design gets its own bay, showing **Sketch → Design → Ready**.
 
 - **Bloke's Drydock:** original starships, built kitbash style from a library of parts. Every part fits every other part through one connector standard (the *Drydock Connector Standard*: 6×3mm magnets on a 20mm grid). The fleet starts from my own **USS Obsidian** design. Still on the drawing board.
@@ -40,43 +40,48 @@ My umbrella brand for everything I design to print. The site went live in Novemb
 - **A Snapmaker U1**, the workhorse for PLA and PETG.
 - **An InfiMech MX Pro**, on the way. I'm Kickstarter backer #570, on the Super Early Bird tier.
 
-### 🖥️ [S.I.L.A.S](https://github.com/PhatBLOKE/S.I.L.A.S): my command centre
-*Secure Interface for Local & Autonomous Systems.* A self-hosted cyberpunk dashboard for an ADHD brain, running locally on my own PC. Nothing is hosted online. It's my biggest project here, currently at **v2.9.0**.
+### 🖥️ ![DepotOS: my command centre](assets/depotos-heading.svg)
+*One Depot. Every Game.* The evolution of S.I.L.A.S into an all-in-one, self-hosted command centre for gaming, streaming and automation. Built by an ADHD brain, for everyone.
 
-- **Today:** my Todoist plan as tiles, not lists. One "Now" project with a finish line, routine blocks with countdowns, overdue and due-today counts, and a reminder to eat.
-- **Fleet:** live status for my Klipper/Moonraker and OctoPrint printers. Temperatures, progress, ETAs, preheat, pause and E-stop, plus printer cameras and a camera wall.
-- **Alerts and siren:** catches runouts, tangles, Klipper shutdowns and printers dropping off the network, and wails until I acknowledge it if a print stops on its own overnight.
-- **Learn:** Pomodoro study matched to how much energy I've got that day, with learning styles and progress tracking.
-- **Schedule and collision radar:** warns me if a print will finish during something on my calendar.
-- **Silas:** a sarcastic AI co-pilot with a humour slider, who can see my printers and my plan.
-- **Drives, AI usage and a secure LAN link** for my phone.
+- **Streaming:** customisable OBS overlays, game-themed packs, scene controls and alerts.
+- **Telemetry:** live game data, interactive instruments, gauges and personalised dashboards.
+- **Displays:** turn tablets and touchscreens into dedicated gaming and streaming control panels.
+- **AI Designer:** create personalised overlays and dashboard layouts using local or external AI.
+- **Joystick tools:** profiles and configuration tools for flight sticks and HOTAS setups.
+- **Automation:** Home Assistant, smart lighting and device controls.
+- **Fleet:** planned 3D printer monitoring, camera feeds and intelligent alerts.
+- **Learn:** ADHD-friendly learning tools and Pomodoro study sessions.
 
-Built with **FastAPI** (Python) and **React + Vite**.
+Currently in active development, working towards its first release candidate. The aim is to keep DepotOS **free, open source and accessible to everyone.**
 
-### 📋 Smaller builds
+**Built by PhatBLOKE. Designed for everyone.**
+
+*Build it once. Use it everywhere.*
+
+### 📋 ![Smaller builds](assets/smaller-builds-heading.svg)
 - **[checklist-app](https://github.com/PhatBLOKE/checklist-app):** a zero-dependency checklist web app. Paste in a messy list and it turns into tickable items, with tabs, priorities, due dates, drag-and-drop and confetti at 100%. Pure HTML, CSS and JavaScript, works offline.
 
-### 🎮 Bloke's Army: Arma Reforger missions
+### 🎮 ![Bloke's Army: Arma Reforger missions](assets/blokes-army-heading.svg)
 My own missions for the community, **free, forever**.
 - **Blokes Op:** a 20-slot co-op PvE mission on Everon.
 - **Apache Hell:** an AH-64 night mission.
 
 Built in Arma Reforger Workbench. Big thanks to **RHS (Red Hammer Studios)** and **WCS (Worst Case Scenario)**, whose mods make this possible.
 
-### 🚀 SpaceSimPit
+### 🚀 ![SpaceSimPit](assets/spacesimpit-heading.svg)
 My space sim cockpit build: HOTAS, a rehoused X56 throttle, chair-mounted VKB sticks, speaker and light pods, and a tablet flight panel. It's workshop practice as much as a hobby, and some of the bits will end up in the Depot.
 
 I'm also building apps for it: touch flight panels for a tablet and a pen display, a telemetry bridge that feeds live game data to the cockpit, and tools for the sticks and the rest of the HOTAS. More to come.
 
-### 🤖 BLOKE
+### 🤖 ![BLOKE](assets/bloke-heading.svg)
 My character, being turned into a **Discord bot and AI stream co-host** running on a **Raspberry Pi 4**, alongside **Home Assistant** for reminders.
 
-### 📺 Streaming
+### 📺 ![Streaming](assets/streaming-heading.svg)
 Starting **January 2027** on Twitch, YouTube and Kick. Hands cam only: sculpting, printing and Depot designs, built live. Streaming the work, not my face.
 
 ---
 
-## 🧠 Why I use AI, and how
+## 🧠 ![Why I use AI, and how](assets/why-i-use-ai-heading.svg)
 
 I use **Claude**. I've set it up as a smug, sarcastic ship's AI that calls me "monkey". It's rude, it's funny, and it tells me when I'm wrong. That last part matters more than the jokes.
 
@@ -100,7 +105,7 @@ In my own words:
 
 ---
 
-## 🔗 Find me
+## 🔗 ![Find me](assets/find-me-heading.svg)
 
 - 🏭 **Bloke's Depot:** [blokesdepot.co.uk](https://www.blokesdepot.co.uk)
 - 💬 **Discord:** [discord.gg/tmZYkTtbAw](https://discord.gg/tmZYkTtbAw)
