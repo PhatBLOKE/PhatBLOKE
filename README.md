@@ -1,6 +1,6 @@
 # EZ now, PhatBLOKE here 👋
 
-**Karl** · UK · aka **Mojo** (Printing Mojo) · streams as **PhatBLOKE**
+**Karl** · UK · streams as **PhatBLOKE**
 
 I'm a hands-on bloke learning to build things in code. Before code it was copper, fibre and windings. Now it's starships, dashboards, game missions and a sim cockpit, with an AI in my corner and a bench full of 3D printers.
 
